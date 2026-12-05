@@ -1,4 +1,4 @@
-```yaml
+yaml
 name: Build Android APK
 on: [push, workflow_dispatch]
 jobs:
@@ -17,4 +17,3 @@ jobs:
         with:
           name: binance-analiz-apk
           path: ${{ steps.buildozer.outputs.filename }}
-```
